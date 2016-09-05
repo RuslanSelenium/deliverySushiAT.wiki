@@ -24,3 +24,8 @@
 ### 4.**What will not be tested**
 * The user's tab (*hasn't developed yet*)
 * The settings tab (*hasn't developed yet*)
+
+### 5.**How will be tested**
+* Writing test cases(.feature) and then it will be automated
+* Only functional testing
+* Black-box testing
