@@ -1,4 +1,4 @@
-# The Test Strategy
+# Test Strategy
 
 **dS** - delivery Sushi
 
