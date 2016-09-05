@@ -13,4 +13,14 @@
 * No Bug-tracking system
 * Trello is the task-manager (https://trello.com/b/TGUzApSp/dsat)
 
-### 3.**What will we test**
+### 3.**What will be tested**
+* The orders list
+* The products list
+* Category's choosing
+* Adding/changing/removing the products
+* The categories list
+* Adding/changing/removing the categories
+
+### 4.**What will not be tested**
+* The user's tab (*hasn't developed yet*)
+* The settings tab (*hasn't developed yet*)
